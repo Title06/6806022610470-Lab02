@@ -15,7 +15,7 @@ import {
 // import { saveItems } from "../data/store";
 
 // ผู้ยืมของแอปนี้
-const USER_ID = "ก้อง";
+const USER_ID = "กาป";
 
 // ---------- หา element ----------
 // querySelector อาจได้ null และได้ type กว้าง ๆ เป็น Element
